@@ -4,24 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TaskFlow - Gestão Inteligente</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Cabeçalho / Navbar -->
     <header class="header">
         <div class="logo">
             <h2>Task<span>Flow</span></h2>
         </div>
         <nav class="nav">
             <a href="#recursos">Recursos</a>
-            <a href="#sobre">Sobre</a>
+            <a href="#planos">Planos</a>
             <a href="#contato">Contato</a>
         </nav>
         <button class="btn btn-secondary">Entrar</button>
     </header>
 
-    <!-- Seção Principal (Hero) -->
     <main>
         <section class="hero">
             <div class="hero-text">
@@ -35,11 +36,10 @@
             </div>
 
             <div class="hero-image">
-                <img src="https://via.placeholder.com/500x350/2563eb/ffffff?text=Demonstra%C3%A7%C3%A3o+do+Sistema" alt="Interface do Sistema TaskFlow">
+                <img src="https://via.placeholder.com/500x350/7c3aed/ffffff?text=Demonstra%C3%A7%C3%A3o+do+Sistema" alt="Interface do Sistema TaskFlow">
             </div>
         </section>
 
-        <!-- Seção de Recursos -->
         <section id="recursos" class="features">
             <h2>Por que escolher o TaskFlow?</h2>
             
@@ -63,9 +63,38 @@
                 </div>
             </div>
         </section>
+
+        <section id="planos" class="pricing">
+            <h2>Escolha o plano ideal para sua equipe</h2>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Gratuito</h3>
+                    <p class="price">R$ 0 <span>/mês</span></p>
+                    <ul>
+                        <li>Até 3 projetos</li>
+                        <li>5 membros na equipe</li>
+                        <li>Suporte comunitário</li>
+                    </ul>
+                    <button class="btn btn-secondary">Começar Grátis</button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <span class="badge">Mais Popular</span>
+                    <h3>Pro</h3>
+                    <p class="price">R$ 49 <span>/mês</span></p>
+                    <ul>
+                        <li>Projetos ilimitados</li>
+                        <li>Até 20 membros</li>
+                        <li>Relatórios avançados</li>
+                        <li>Suporte prioritário 24/7</li>
+                    </ul>
+                    <button class="btn btn-primary">Assinar Pro</button>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <!-- Rodapé -->
     <footer class="footer">
         <p>&copy; 2026 TaskFlow. Todos os direitos reservados.</p>
     </footer>
