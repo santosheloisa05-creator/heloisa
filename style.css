@@ -1,14 +1,14 @@
-/* Reseta estilos padrão */
+/* Reseta estilos padrão e altera a fonte base */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 body {
-    background-color: #f8fafc;
-    color: #1e293b;
+    background-color: #faf5ff;
+    color: #1e1b4b;
     line-height: 1.6;
 }
 
@@ -19,55 +19,57 @@ body {
     align-items: center;
     padding: 1.5rem 5%;
     background-color: #ffffff;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.03);
 }
 
 .logo h2 {
     color: #0f172a;
+    font-size: 1.5rem;
 }
 
 .logo span {
-    color: #2563eb;
+    color: #7c3aed; /* Novo tom de roxo principal */
 }
 
 .nav a {
     margin: 0 1rem;
     text-decoration: none;
-    color: #475569;
+    color: #4c1d95;
     font-weight: 500;
     transition: color 0.3s;
 }
 
 .nav a:hover {
-    color: #2563eb;
+    color: #7c3aed;
 }
 
 /* Botões */
 .btn {
     padding: 0.75rem 1.5rem;
     border: none;
-    border-radius: 6px;
+    border-radius: 8px;
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.3s;
+    transition: all 0.3s ease;
 }
 
 .btn-primary {
-    background-color: #2563eb;
+    background-color: #7c3aed;
     color: #ffffff;
 }
 
 .btn-primary:hover {
-    background-color: #1d4ed8;
+    background-color: #6d28d9;
+    transform: translateY(-1px);
 }
 
 .btn-secondary {
-    background-color: #f1f5f9;
-    color: #0f172a;
+    background-color: #f3e8ff;
+    color: #5b21b6;
 }
 
 .btn-secondary:hover {
-    background-color: #e2e8f0;
+    background-color: #e9d5ff;
 }
 
 /* Seção Hero */
@@ -75,7 +77,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 4rem 5%;
+    padding: 5rem 5%;
     gap: 2rem;
 }
 
@@ -84,7 +86,7 @@ body {
 }
 
 .hero-text h1 {
-    font-size: 2.5rem;
+    font-size: 2.75rem;
     color: #0f172a;
     margin-bottom: 1rem;
     line-height: 1.2;
@@ -92,7 +94,7 @@ body {
 
 .hero-text p {
     font-size: 1.125rem;
-    color: #475569;
+    color: #4b5563;
     margin-bottom: 2rem;
 }
 
@@ -104,14 +106,14 @@ body {
 .hero-form input {
     flex: 1;
     padding: 0.75rem 1rem;
-    border: 1px solid #cbd5e1;
-    border-radius: 6px;
+    border: 1px solid #ddd6fe;
+    border-radius: 8px;
     font-size: 1rem;
     outline: none;
 }
 
 .hero-form input:focus {
-    border-color: #2563eb;
+    border-color: #7c3aed;
 }
 
 .hero-image {
@@ -123,12 +125,12 @@ body {
     max-width: 100%;
     height: auto;
     border-radius: 12px;
-    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 25px -5px rgba(124, 58, 237, 0.2);
 }
 
 /* Seção Recursos */
 .features {
-    padding: 4rem 5%;
+    padding: 5rem 5%;
     background-color: #ffffff;
     text-align: center;
 }
@@ -147,15 +149,16 @@ body {
 
 .card {
     padding: 2rem;
-    border: 1px solid #e2e8f0;
-    border-radius: 8px;
-    background-color: #f8fafc;
+    border: 1px solid #f3e8ff;
+    border-radius: 12px;
+    background-color: #faf5ff;
     text-align: left;
-    transition: transform 0.3s;
+    transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .card:hover {
     transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(124, 58, 237, 0.08);
 }
 
 .card .icon {
@@ -169,7 +172,88 @@ body {
 }
 
 .card p {
-    color: #64748b;
+    color: #6b7280;
+    font-size: 0.95rem;
+}
+
+/* ESTILOS DA NOVA SEÇÃO: Planos e Preços */
+.pricing {
+    padding: 5rem 5%;
+    text-align: center;
+    background-color: #faf5ff;
+}
+
+.pricing h2 {
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    color: #0f172a;
+}
+
+.pricing-grid {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.pricing-card {
+    background-color: #ffffff;
+    border: 1px solid #e9d5ff;
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    width: 100%;
+    max-width: 320px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.pricing-card.featured {
+    border: 2px solid #7c3aed;
+    box-shadow: 0 10px 25px rgba(124, 58, 237, 0.15);
+}
+
+.badge {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #7c3aed;
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+.pricing-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.pricing-card .price {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #7c3aed;
+    margin-bottom: 1.5rem;
+}
+
+.pricing-card .price span {
+    font-size: 1rem;
+    color: #6b7280;
+    font-weight: 400;
+}
+
+.pricing-card ul {
+    list-style: none;
+    margin-bottom: 2rem;
+    flex-grow: 1;
+}
+
+.pricing-card li {
+    margin-bottom: 0.75rem;
+    color: #4b5563;
     font-size: 0.95rem;
 }
 
@@ -182,7 +266,7 @@ body {
     font-size: 0.9rem;
 }
 
-/* Responsividade para telas menores (Celulares) */
+/* Responsividade */
 @media (max-width: 768px) {
     .header {
         flex-direction: column;
@@ -196,5 +280,10 @@ body {
 
     .hero-form {
         flex-direction: column;
+    }
+
+    .pricing-grid {
+        flex-direction: column;
+        align-items: center;
     }
 }
