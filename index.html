@@ -13,14 +13,14 @@
 
     <header class="header">
         <div class="logo">
-            <h2>Task<span>Flow</span></h2>
+            <a href="#" class="logo-text">Task<span>Flow</span></a>
         </div>
         <nav class="nav">
             <a href="#recursos">Recursos</a>
             <a href="#planos">Planos</a>
             <a href="#contato">Contato</a>
         </nav>
-        <button class="btn btn-secondary">Entrar</button>
+        <button type="button" class="btn btn-secondary">Entrar</button>
     </header>
 
     <main>
@@ -30,13 +30,14 @@
                 <p>O TaskFlow é a solução completa para gerenciar seus projetos, automatizar tarefas e aumentar a produtividade da sua equipe em um só lugar.</p>
                 
                 <form class="hero-form" onsubmit="event.preventDefault();">
-                    <input type="email" placeholder="Digite seu melhor e-mail" required>
+                    <label for="hero-email" class="sr-only">Digite seu e-mail</label>
+                    <input type="email" id="hero-email" placeholder="Digite seu melhor e-mail" required>
                     <button type="submit" class="btn btn-primary">Começar Agora</button>
                 </form>
             </div>
 
             <div class="hero-image">
-                <img src="https://via.placeholder.com/500x350/7c3aed/ffffff?text=Demonstra%C3%A7%C3%A3o+do+Sistema" alt="Interface do Sistema TaskFlow">
+                <img src="https://via.placeholder.com/500x350/7c3aed/ffffff?text=Demonstra%C3%A7%C3%A3o+do+Sistema" alt="Interface do Sistema TaskFlow" width="500" height="350">
             </div>
         </section>
 
@@ -44,23 +45,23 @@
             <h2>Por que escolher o TaskFlow?</h2>
             
             <div class="cards-grid">
-                <div class="card">
-                    <div class="icon">🚀</div>
+                <article class="card">
+                    <div class="icon" aria-hidden="true">🚀</div>
                     <h3>Alta Performance</h3>
                     <p>Acompanhe métricas e resultados em tempo real com relatórios automáticos.</p>
-                </div>
+                </article>
 
-                <div class="card">
-                    <div class="icon">🔒</div>
+                <article class="card">
+                    <div class="icon" aria-hidden="true">🔒</div>
                     <h3>Segurança Total</h3>
                     <p>Seus dados estão protegidos com criptografia de ponta a ponta e backups diários.</p>
-                </div>
+                </article>
 
-                <div class="card">
-                    <div class="icon">👥</div>
+                <article class="card">
+                    <div class="icon" aria-hidden="true">👥</div>
                     <h3>Trabalho em Equipe</h3>
                     <p>Colabore com seu time enviando mensagens, tarefas e arquivos de forma centralizada.</p>
-                </div>
+                </article>
             </div>
         </section>
 
@@ -68,7 +69,7 @@
             <h2>Escolha o plano ideal para sua equipe</h2>
             
             <div class="pricing-grid">
-                <div class="pricing-card">
+                <article class="pricing-card">
                     <h3>Gratuito</h3>
                     <p class="price">R$ 0 <span>/mês</span></p>
                     <ul>
@@ -76,10 +77,10 @@
                         <li>5 membros na equipe</li>
                         <li>Suporte comunitário</li>
                     </ul>
-                    <button class="btn btn-secondary">Começar Grátis</button>
-                </div>
+                    <button type="button" class="btn btn-secondary">Começar Grátis</button>
+                </article>
 
-                <div class="pricing-card featured">
+                <article class="pricing-card featured">
                     <span class="badge">Mais Popular</span>
                     <h3>Pro</h3>
                     <p class="price">R$ 49 <span>/mês</span></p>
@@ -89,8 +90,8 @@
                         <li>Relatórios avançados</li>
                         <li>Suporte prioritário 24/7</li>
                     </ul>
-                    <button class="btn btn-primary">Assinar Pro</button>
-                </div>
+                    <button type="button" class="btn btn-primary">Assinar Pro</button>
+                </article>
             </div>
         </section>
     </main>
